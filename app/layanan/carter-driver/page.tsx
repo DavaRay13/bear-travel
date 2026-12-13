@@ -81,7 +81,7 @@ export default function LayananCarterDriverPage() {
     destination: `Area Perjalanan ${durationDays} Hari`,
     date: startDate || today,
     passengers: 1,
-    operator: "Sagara Charter & Tour",
+    operator: "Bear Trans Charter & Tour",
     vehicle,
     durationDays,
     name,

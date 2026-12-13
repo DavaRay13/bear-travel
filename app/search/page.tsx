@@ -9,7 +9,7 @@ import { TicketData } from "@/lib/whatsapp"
 const mockSchedules = [
   {
     id: "SCH-001",
-    operator: "Saraga Executive Class",
+    operator: "Bear Trans Executive Class",
     vehicle: "Toyota Hiace Commuter",
     depTime: "Sesi Pagi",
     timeNote: "06:00 - 12:00 (Jam Fleksibel)",
@@ -21,7 +21,7 @@ const mockSchedules = [
   },
   {
     id: "SCH-002",
-    operator: "Sagara Royal Class",
+    operator: "Bear Trans Royal Class",
     vehicle: "Toyota Hiace Premio",
     depTime: "Sesi Siang",
     timeNote: "12:00 - 17:00 (Jam Fleksibel)",
@@ -39,7 +39,7 @@ const mockSchedules = [
   },
   {
     id: "SCH-003",
-    operator: "Saraga Executive Class",
+    operator: "Bear Trans Executive Class",
     vehicle: "Toyota Hiace Commuter",
     depTime: "Sesi Malam",
     timeNote: "18:00 - 23:00 (Jam Fleksibel)",
@@ -51,7 +51,7 @@ const mockSchedules = [
   },
   {
     id: "SCH-004",
-    operator: "Sagara Royal VIP Class",
+    operator: "Bear Trans Royal VIP Class",
     vehicle: "Toyota Hiace Premio",
     depTime: "Full Fleksibel",
     timeNote: "Sesuai Permintaan Penumpang",

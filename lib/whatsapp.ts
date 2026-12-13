@@ -39,17 +39,17 @@ export function formatDateIndonesian(dateStr: string): string {
 
 export function formatTicketToWhatsAppMessage(data: TicketData): string {
   const formattedDate = formatDateIndonesian(data.date)
-  const operatorName = data.operator || "Saraga Executive Class"
+  const operatorName = data.operator || "Bear Trans Executive Class"
   const vehicleName = data.vehicle || "Toyota Hiace Premio"
   const type = data.serviceType || "reguler"
 
-  let headerTitle = "🎫 *TIKET RESERVASI TRAVEL REGULER - SARAGA WISATA*"
+  let headerTitle = "🎫 *TIKET RESERVASI TRAVEL REGULER - BEAR TRANS*"
   if (type === "carter_drop") {
-    headerTitle = "🚖 *TIKET CARTER DROP PRIVAT - SARAGA WISATA*"
+    headerTitle = "🚖 *TIKET CARTER DROP PRIVAT - BEAR TRANS*"
   } else if (type === "carter_driver") {
-    headerTitle = "🚘 *TIKET CARTER MOBIL + DRIVER - SARAGA WISATA*"
+    headerTitle = "🚘 *TIKET CARTER MOBIL + DRIVER - BEAR TRANS*"
   } else if (type === "paket_kilat") {
-    headerTitle = "📦 *FORM RESI KIRIM PAKET KILAT - SARAGA WISATA*"
+    headerTitle = "📦 *FORM RESI KIRIM PAKET KILAT - BEAR TRANS*"
   }
 
   let msg = `=================================\n`
@@ -113,9 +113,9 @@ export function formatTicketToWhatsAppMessage(data: TicketData): string {
   msg += `=================================\n\n`
 
   if (type === "reguler" && !data.name && !data.pickupAddr) {
-    msg += `Halo Admin Saraga Wisata, saya ingin pesan tiket travel dengan detail di atas. Mohon info ketersediaan kursi dan total biayanya ya. Untuk nama & lokasi jemput akan saya kirim di chat ini. Terima kasih! 🙏`
+    msg += `Halo Admin Bear Trans, saya ingin pesan tiket travel dengan detail di atas. Mohon info ketersediaan kursi dan total biayanya ya. Untuk nama & lokasi jemput akan saya kirim di chat ini. Terima kasih! 🙏`
   } else {
-    msg += `Halo Admin Saraga Wisata, mohon diproses reservasi tiket saya di atas. Terima kasih! 🙏`
+    msg += `Halo Admin Bear Trans, mohon diproses reservasi tiket saya di atas. Terima kasih! 🙏`
   }
 
   return msg

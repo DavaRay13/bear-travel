@@ -45,7 +45,7 @@ export default function LayananPaketKilatPage() {
     destination: receiverCity,
     date: date || today,
     passengers: 1,
-    operator: "Sagara Express Parcel",
+    operator: "Bear Trans Express Parcel",
     vehicle: "Travel Shuttle Same-Day",
     packageType: `${pkgType} (${packageDesc})`,
     name: senderName,
@@ -284,7 +284,7 @@ export default function LayananPaketKilatPage() {
                   {/* Top Overlay Badge */}
                   <div className="absolute top-4 left-4 flex items-center gap-2">
                     <span className="rounded-full border border-emerald-400/40 bg-sagara-950/90 px-3.5 py-1.5 text-[11px] font-black tracking-wider text-emerald-300 uppercase shadow backdrop-blur-md">
-                      ★ SARAGA EXPRESS PARCEL
+                      ★ BEAR TRANS EXPRESS PARCEL
                     </span>
                   </div>
 

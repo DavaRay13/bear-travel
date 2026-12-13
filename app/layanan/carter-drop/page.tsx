@@ -125,7 +125,7 @@ export default function LayananCarterDropPage() {
     destination: dropoffAddr || "Alamat Antar",
     date: date || today,
     passengers: 1,
-    operator: "Sagara Charter Private Class",
+    operator: "Bear Trans Charter Private Class",
     vehicle,
     depTime: time,
     name,

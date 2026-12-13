@@ -80,11 +80,11 @@ export default function WhatsAppTicketModal({
         <div className="flex items-center justify-between border-b border-emerald-900 bg-[#075e54] p-4 text-white shadow-md">
           <div className="flex items-center gap-3">
             <div className="flex h-10 w-10 items-center justify-center rounded-full bg-amber-400 text-sm font-black text-sagara-950 shadow">
-              SW
+              BT
             </div>
             <div>
               <h3 className="text-sm leading-snug font-bold">
-                CS Saraga Wisata Official
+                CS Bear Trans Official
               </h3>
               <p className="flex items-center gap-1.5 text-[11px] text-emerald-200">
                 <span className="h-2 w-2 animate-pulse rounded-full bg-emerald-400" />

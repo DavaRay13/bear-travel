@@ -6,7 +6,7 @@ import { WHATSAPP_CENTER_DISPLAY, WHATSAPP_CENTER_NUMBER } from "@/lib/whatsapp"
 export default function FloatingWhatsApp() {
   const [isHovered, setIsHovered] = useState(false)
   const defaultMsg = encodeURIComponent(
-    "Halo CS Saraga Wisata, saya ingin bertanya / pesan tiket travel."
+    "Halo CS Bear Trans, saya ingin bertanya / pesan tiket travel."
   )
   const waUrl = `https://wa.me/${WHATSAPP_CENTER_NUMBER}?text=${defaultMsg}`
 
@@ -23,7 +23,7 @@ export default function FloatingWhatsApp() {
         <div className="flex items-center gap-2">
           <span className="h-2 w-2 animate-pulse rounded-full bg-emerald-400" />
           <span className="text-xs font-extrabold text-white">
-            CS Saraga Wisata
+            CS Bear Trans
           </span>
         </div>
         <p className="mt-0.5 text-[11px] font-bold text-emerald-300">
@@ -38,7 +38,7 @@ export default function FloatingWhatsApp() {
         rel="noopener noreferrer"
         onMouseEnter={() => setIsHovered(true)}
         onMouseLeave={() => setIsHovered(false)}
-        aria-label="Chat WhatsApp CS Owner Saraga Wisata"
+        aria-label="Chat WhatsApp CS Owner Bear Trans"
         className="group relative flex h-14 w-14 cursor-pointer items-center justify-center rounded-full bg-emerald-500 text-white shadow-2xl shadow-emerald-500/40 transition-all duration-300 hover:scale-110 hover:bg-emerald-600 hover:shadow-emerald-500/60 active:scale-95 sm:h-16 sm:w-16"
       >
         {/* Pulsing Outer Ring */}

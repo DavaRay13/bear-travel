@@ -112,7 +112,7 @@ export default function LayananRegulerPage() {
     destination: effectiveDestination,
     date: date || today,
     passengers,
-    operator: "Saraga Wisata Travel",
+    operator: "Bear Trans Travel",
     vehicle: "Disesuaikan Armada",
     depTime: `${selectedSession} / Fleksibel WA`,
     name: name || "Pelanggan Travel",

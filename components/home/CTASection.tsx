@@ -52,7 +52,7 @@ export default function CTASection() {
             <a
               href={getWhatsAppShareUrl(
                 WHATSAPP_CENTER_NUMBER,
-                "Halo Saraga Wisata, saya ingin memesan tiket travel"
+                "Halo Bear Trans, saya ingin memesan tiket travel"
               )}
               target="_blank"
               rel="noopener noreferrer"

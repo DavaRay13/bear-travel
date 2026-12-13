@@ -15,7 +15,7 @@ function BookingWizard() {
   const destination = searchParams.get("destination") || "Bandung"
   const date = searchParams.get("date") || ""
   const passengers = Number(searchParams.get("passengers")) || 1
-  const operator = searchParams.get("operator") || "Saraga Executive Class"
+  const operator = searchParams.get("operator") || "Bear Trans Executive Class"
   const vehicle = searchParams.get("vehicle") || "Toyota Hiace Premio"
   const depTime = searchParams.get("depTime") || "07:30"
 
@@ -179,7 +179,7 @@ function BookingWizard() {
               </h2>
               <div className="mt-4 space-y-3">
                 <p className="text-xs leading-relaxed text-warm-500">
-                  Semua transaksi pembayaran dan konfirmasi tiket Saraga Wisata
+                  Semua transaksi pembayaran dan konfirmasi tiket Bear Trans
                   dilakukan langsung oleh CS operator via WhatsApp.
                 </p>
                 <div className="mt-4 border-t border-warm-100 pt-3">

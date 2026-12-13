@@ -89,7 +89,7 @@ export default function CaraBookingPage() {
               <a
                 href={getWhatsAppShareUrl(
                   WHATSAPP_CENTER_NUMBER,
-                  "Halo Saraga Wisata, saya ingin bertanya tentang cara booking"
+                  "Halo Bear Trans, saya ingin bertanya tentang cara booking"
                 )}
                 target="_blank"
                 rel="noopener noreferrer"
