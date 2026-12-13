@@ -3,6 +3,7 @@
 import React, { useState } from "react"
 import {
   TicketData,
+  WHATSAPP_CENTER_NUMBER,
   formatTicketToWhatsAppMessage,
   getWhatsAppShareUrl,
 } from "@/lib/whatsapp"
@@ -62,8 +63,8 @@ export default function WhatsAppTicketModal({
   }
 
   const handleSendWA = () => {
-    const url = getWhatsAppShareUrl("6285126342343", rawMessage)
-    window.open(url, "_blank")
+    const url = getWhatsAppShareUrl(WHATSAPP_CENTER_NUMBER, rawMessage)
+    window.open(url, "_blank", "noopener,noreferrer")
   }
 
   const now = new Date()

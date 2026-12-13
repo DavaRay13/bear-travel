@@ -3,6 +3,7 @@
 import React, { useState } from "react"
 import {
   TicketData,
+  WHATSAPP_CENTER_NUMBER,
   formatDateIndonesian,
   getWhatsAppShareUrl,
 } from "@/lib/whatsapp"
@@ -58,8 +59,8 @@ export default function BarcodeTicketModal({
 
   const handleSendWA = () => {
     const message = `Halo CS Saraga Wisata, ini kode E-Tiket Barcode saya:\n\n*KODE TIKET: ${ticketCode}*\n• Layanan: ${serviceName}\n• Rute: ${data.origin} ➤ ${data.destination}\n• Tanggal: ${formatDateIndonesian(data.date)}\n\nMohon dikonfirmasi penjemputannya. Terima kasih!`
-    const url = getWhatsAppShareUrl("6285126342343", message)
-    window.open(url, "_blank")
+    const url = getWhatsAppShareUrl(WHATSAPP_CENTER_NUMBER, message)
+    window.open(url, "_blank", "noopener,noreferrer")
   }
 
   return (

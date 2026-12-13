@@ -1,6 +1,7 @@
 "use client"
 
 import React, { useState } from "react"
+import Image from "next/image"
 import WhatsAppTicketModal from "@/components/WhatsAppTicketModal"
 import { TicketData } from "@/lib/whatsapp"
 
@@ -189,10 +190,14 @@ export default function LayananRegulerPage() {
           <div className="mx-auto mb-10 max-w-6xl">
             <div className="group relative overflow-hidden rounded-[36px] border border-amber-400/30 bg-gradient-to-b from-white/15 to-white/5 p-3 shadow-2xl backdrop-blur-xl sm:p-4">
               <div className="relative h-80 w-full overflow-hidden rounded-[28px] bg-warm-900 sm:h-[440px] md:h-[500px] lg:h-[540px]">
-                <img
+                <Image
                   src="/images/services/travel-reguler.png"
                   alt="Saraga Travel Reguler Door-to-Door Pickup"
-                  className="h-full w-full object-cover object-center transition-transform duration-700 group-hover:scale-105"
+                  fill
+                  sizes="(max-width: 1280px) 100vw, 1152px"
+                  loading="eager"
+                  fetchPriority="high"
+                  className="object-cover object-center transition-transform duration-700 group-hover:scale-105"
                 />
                 <div className="absolute inset-0 bg-gradient-to-t from-warm-950 via-transparent to-black/20" />
 

@@ -1,4 +1,5 @@
 import TrueFocus from "@/components/ui/TrueFocus"
+import { WHATSAPP_CENTER_NUMBER, getWhatsAppShareUrl } from "@/lib/whatsapp"
 
 export default function CTASection() {
   return (
@@ -49,7 +50,10 @@ export default function CTASection() {
 
           <div className="flex w-full justify-center pt-4">
             <a
-              href="https://wa.me/6281399923755?text=Halo%20Saraga%20Wisata%2C%20saya%20ingin%20memesan%20tiket%20travel"
+              href={getWhatsAppShareUrl(
+                WHATSAPP_CENTER_NUMBER,
+                "Halo Saraga Wisata, saya ingin memesan tiket travel"
+              )}
               target="_blank"
               rel="noopener noreferrer"
               className="inline-flex items-center gap-3 rounded-2xl bg-emerald-600 px-10 py-4 text-xs font-black tracking-wider text-white uppercase shadow-xl shadow-emerald-600/20 transition-all hover:bg-emerald-700 hover:shadow-emerald-600/40 active:scale-[0.98]"

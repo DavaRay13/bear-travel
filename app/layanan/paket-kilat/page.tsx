@@ -1,6 +1,7 @@
 "use client"
 
 import React, { useState } from "react"
+import Image from "next/image"
 import WhatsAppTicketModal from "@/components/WhatsAppTicketModal"
 import { TicketData } from "@/lib/whatsapp"
 
@@ -269,10 +270,14 @@ export default function LayananPaketKilatPage() {
               {/* DOMINANT Showcase Image Banner */}
               <div className="group relative overflow-hidden rounded-[32px] border border-emerald-400/30 bg-gradient-to-b from-white/15 to-white/5 p-3 shadow-2xl backdrop-blur-xl">
                 <div className="relative h-72 w-full overflow-hidden rounded-[24px] bg-warm-900 sm:h-96 md:h-[420px]">
-                  <img
+                  <Image
                     src="/images/services/paket-kilat.png"
                     alt="Sagara Express Same-Day Cargo Delivery"
-                    className="h-full w-full object-cover transition-transform duration-700 group-hover:scale-105"
+                    fill
+                    sizes="(max-width: 1024px) 100vw, 55vw"
+                    loading="eager"
+                    fetchPriority="high"
+                    className="object-cover transition-transform duration-700 group-hover:scale-105"
                   />
                   <div className="absolute inset-0 bg-gradient-to-t from-warm-950 via-transparent to-black/20" />
 

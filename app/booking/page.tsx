@@ -36,7 +36,7 @@ function BookingWizard() {
   const handleOpenWhatsApp = () => {
     const whatsappMessage = formatTicketToWhatsAppMessage(currentTicketData)
     const waLink = getWhatsAppShareUrl(undefined, whatsappMessage)
-    window.open(waLink, "_blank")
+    window.open(waLink, "_blank", "noopener,noreferrer")
   }
 
   return (

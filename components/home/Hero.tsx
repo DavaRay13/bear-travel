@@ -1,14 +1,8 @@
 "use client"
 
-import React from "react"
+import React, { useEffect, useState } from "react"
 import Link from "next/link"
-import { Swiper, SwiperSlide } from "swiper/react"
-import { Autoplay, EffectFade, Pagination } from "swiper/modules"
-
-// Import Swiper styles
-import "swiper/css"
-import "swiper/css/effect-fade"
-import "swiper/css/pagination"
+import Image from "next/image"
 
 const heroSlides = [
   {
@@ -65,37 +59,42 @@ const services = [
 ]
 
 export default function Hero() {
+  const [activeSlide, setActiveSlide] = useState(0)
+
+  useEffect(() => {
+    const timer = window.setInterval(() => {
+      setActiveSlide((prev) => (prev + 1) % heroSlides.length)
+    }, 5000)
+    return () => window.clearInterval(timer)
+  }, [])
+
   return (
     <section className="relative flex min-h-[90vh] flex-col justify-between overflow-hidden bg-warm-100">
       {/* 100% Bright, Unfiltered Background Slider */}
       <div className="absolute inset-0 z-0">
-        <Swiper
-          modules={[Autoplay, EffectFade, Pagination]}
-          effect="fade"
-          fadeEffect={{ crossFade: true }}
-          autoplay={{ delay: 5000, disableOnInteraction: false }}
-          pagination={{
-            clickable: true,
-            el: ".hero-swiper-pagination",
-          }}
-          loop={true}
-          className="h-full w-full"
-        >
+        <div className="relative h-full w-full">
           {heroSlides.map((slide, idx) => (
-            <SwiperSlide key={idx} className="relative h-full w-full">
-              {/* Use native <img> with loading=lazy for better mobile performance */}
-              <img
+            <div
+              key={slide.image}
+              className={`absolute inset-0 h-full w-full transition-opacity duration-1000 ${
+                idx === activeSlide ? "z-10 opacity-100" : "z-0 opacity-0"
+              }`}
+              aria-hidden={idx !== activeSlide}
+            >
+              <Image
                 src={slide.image}
                 alt={slide.title}
-                className="absolute inset-0 h-full w-full object-cover"
+                fill
+                sizes="100vw"
+                className="object-cover"
                 loading={idx === 0 ? "eager" : "lazy"}
-                decoding="async"
+                fetchPriority={idx === 0 ? "high" : "auto"}
               />
               {/* Minimal top shadow for Navbar contrast only */}
               <div className="pointer-events-none absolute top-0 right-0 left-0 h-32 bg-gradient-to-b from-black/50 to-transparent" />
-            </SwiperSlide>
+            </div>
           ))}
-        </Swiper>
+        </div>
       </div>
 
       {/* Top Banner Tagline (Minimal, Non-obstructive) */}
@@ -165,8 +164,22 @@ export default function Hero() {
           </div>
         </div>
 
-        {/* Swiper Pagination Indicator */}
-        <div className="hero-swiper-pagination relative z-30 mt-4 flex justify-center gap-2" />
+        {/* Slide Pagination Indicator */}
+        <div className="relative z-30 mt-4 flex justify-center gap-2">
+          {heroSlides.map((slide, idx) => (
+            <button
+              key={slide.title}
+              type="button"
+              onClick={() => setActiveSlide(idx)}
+              aria-label={`Tampilkan slide ${slide.title}`}
+              className={`h-2.5 rounded-full transition-all duration-300 ${
+                idx === activeSlide
+                  ? "w-7 bg-amber-400"
+                  : "w-2.5 bg-white/60 hover:bg-white"
+              }`}
+            />
+          ))}
+        </div>
       </div>
     </section>
   )

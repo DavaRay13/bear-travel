@@ -1,6 +1,7 @@
 "use client"
 
 import { ArrowLeft, ArrowRight } from "lucide-react"
+import Image from "next/image"
 import { useEffect, useState } from "react"
 
 import { Button } from "@/components/ui/button"
@@ -158,10 +159,13 @@ const Gallery4 = ({
               >
                 <a href={item.href} className="group block rounded-xl">
                   <div className="group relative h-full min-h-[25rem] max-w-full overflow-hidden rounded-2xl border border-warm-200 shadow-md md:aspect-[5/4] lg:aspect-[16/9]">
-                    <img
+                    <Image
                       src={item.image}
                       alt={item.title}
-                      className="absolute h-full w-full object-cover object-center transition-transform duration-500 group-hover:scale-105"
+                      fill
+                      sizes="(max-width: 768px) 320px, 360px"
+                      loading="lazy"
+                      className="object-cover object-center transition-transform duration-500 group-hover:scale-105"
                     />
                     {/* Premium Dark Gradient Overlay */}
                     <div className="absolute inset-0 h-full bg-gradient-to-t from-sagara-950 via-sagara-950/40 to-transparent" />

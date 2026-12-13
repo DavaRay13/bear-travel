@@ -1,7 +1,7 @@
 "use client"
 
 import type React from "react"
-import { useEffect, useRef } from "react"
+import { useEffect, useRef, useState } from "react"
 import {
   Home,
   CheckCircle,
@@ -28,9 +28,27 @@ import Link from "next/link"
 export default function AboutUsSection() {
   const sectionRef = useRef<HTMLDivElement>(null)
   const statsRef = useRef<HTMLDivElement>(null)
+  const videoContainerRef = useRef<HTMLDivElement>(null)
+  const [shouldLoadVideo, setShouldLoadVideo] = useState(false)
   // once:true — animate only when enters view, never re-run (better for mobile)
   const isInView = useInView(sectionRef, { once: true, amount: 0.1 })
   const isStatsInView = useInView(statsRef, { once: true, amount: 0.3 })
+
+  useEffect(() => {
+    const el = videoContainerRef.current
+    if (!el || shouldLoadVideo) return
+    const observer = new IntersectionObserver(
+      (entries) => {
+        if (entries.some((entry) => entry.isIntersecting)) {
+          setShouldLoadVideo(true)
+          observer.disconnect()
+        }
+      },
+      { rootMargin: "200px" }
+    )
+    observer.observe(el)
+    return () => observer.disconnect()
+  }, [shouldLoadVideo])
 
   const containerVariants = {
     hidden: { opacity: 0 },
@@ -193,21 +211,23 @@ export default function AboutUsSection() {
           {/* Center Image */}
           <div className="order-first mb-8 flex items-center justify-center md:order-none md:mb-0">
             <motion.div
+              ref={videoContainerRef}
               className="relative w-full max-w-xs"
               variants={itemVariants}
             >
               <motion.div
-                className="overflow-hidden rounded-3xl border border-warm-200 shadow-2xl"
+                className="overflow-hidden rounded-3xl border border-warm-200 bg-sagara-950 shadow-2xl"
                 initial={{ scale: 0.9, opacity: 0 }}
                 animate={{ scale: 1, opacity: 1 }}
                 transition={{ duration: 0.8, delay: 0.3 }}
                 whileHover={{ scale: 1.03, transition: { duration: 0.3 } }}
               >
                 <video
-                  src="/images/logo/logo-loop.mp4"
+                  src={shouldLoadVideo ? "/images/logo/logo-loop.mp4" : undefined}
+                  preload="none"
                   aria-label="Bear Trans Logo Loop"
                   className="h-[400px] w-full object-cover"
-                  autoPlay
+                  autoPlay={shouldLoadVideo}
                   loop
                   muted
                   playsInline

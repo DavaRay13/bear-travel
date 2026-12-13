@@ -1,6 +1,7 @@
 "use client"
 
 import React, { useState } from "react"
+import Image from "next/image"
 import WhatsAppTicketModal from "@/components/WhatsAppTicketModal"
 import { TicketData } from "@/lib/whatsapp"
 
@@ -186,10 +187,13 @@ export default function FleetShowcase() {
               <div>
                 {/* Vehicle Image Banner */}
                 <div className="relative flex h-48 w-full items-center justify-center overflow-hidden bg-gradient-to-b from-warm-200/40 to-warm-100/20 p-4 sm:h-52">
-                  <img
+                  <Image
                     src={car.image}
                     alt={car.name}
-                    className="h-full w-full object-contain drop-shadow-md transition-transform duration-500 group-hover:scale-105"
+                    fill
+                    sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 25vw"
+                    loading="lazy"
+                    className="object-contain p-4 drop-shadow-md transition-transform duration-500 group-hover:scale-105"
                   />
                   <span className="absolute top-3 right-3 rounded-full border border-amber-400/30 bg-sagara-950 px-2.5 py-1 text-[10px] font-black tracking-wider text-amber-300 uppercase shadow-sm">
                     {car.badge}

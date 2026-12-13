@@ -1,14 +1,14 @@
 "use client"
 
 import React, { useState } from "react"
+import { WHATSAPP_CENTER_DISPLAY, WHATSAPP_CENTER_NUMBER } from "@/lib/whatsapp"
 
 export default function FloatingWhatsApp() {
   const [isHovered, setIsHovered] = useState(false)
-  const ownerPhone = "6285126342343"
   const defaultMsg = encodeURIComponent(
     "Halo CS Saraga Wisata, saya ingin bertanya / pesan tiket travel."
   )
-  const waUrl = `https://wa.me/${ownerPhone}?text=${defaultMsg}`
+  const waUrl = `https://wa.me/${WHATSAPP_CENTER_NUMBER}?text=${defaultMsg}`
 
   return (
     <div className="pointer-events-auto fixed right-4 bottom-20 z-50 flex items-center gap-3 sm:right-8 sm:bottom-8">
@@ -27,7 +27,7 @@ export default function FloatingWhatsApp() {
           </span>
         </div>
         <p className="mt-0.5 text-[11px] font-bold text-emerald-300">
-          +62 851-2634-2343 (Fast Response 24/7)
+          {WHATSAPP_CENTER_DISPLAY} (Fast Response 24/7)
         </p>
       </div>
 

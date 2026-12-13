@@ -121,8 +121,12 @@ export function formatTicketToWhatsAppMessage(data: TicketData): string {
   return msg
 }
 
+export const WHATSAPP_CENTER_NUMBER = "6285781265806"
+export const WHATSAPP_CENTER_DISPLAY = "+62 857-8126-5806"
+export const WHATSAPP_CENTER_LOCAL = "0857-8126-5806"
+
 export function getWhatsAppShareUrl(
-  phoneNumber: string = "6285126342343",
+  phoneNumber: string = WHATSAPP_CENTER_NUMBER,
   message: string
 ): string {
   const cleanPhone = phoneNumber.replace(/[^0-9]/g, "")

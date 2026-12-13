@@ -20,7 +20,14 @@
 
 # misc
 .DS_Store
+Thumbs.db
+desktop.ini
 *.pem
+*.tmp
+*.temp
+*.bak
+*.swp
+.idea/
 
 # debug
 npm-debug.log*

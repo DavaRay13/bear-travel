@@ -10,6 +10,7 @@ import {
   MouseEvent,
 } from "react"
 import { gsap } from "gsap"
+import Image from "next/image"
 
 import "./AccordionGallery.css"
 
@@ -318,10 +319,14 @@ const AccordionGallery = ({
                   mediaRefs.current[i] = el
                 }}
               >
-                <img
+                <Image
                   src={item.image}
                   alt={item.alt || item.label || ""}
+                  fill
+                  sizes="(max-width: 768px) 100vw, 33vw"
+                  loading="lazy"
                   draggable={false}
+                  className="object-cover"
                 />
               </span>
               <span className="ag-panel__overlay" aria-hidden="true" />

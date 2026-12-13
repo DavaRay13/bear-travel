@@ -2,6 +2,7 @@
 
 import React, { useState } from "react"
 import Link from "next/link"
+import Image from "next/image"
 import { motion, AnimatePresence } from "framer-motion"
 import { ArrowRight, MapPin, Sparkles, Clock, Navigation } from "lucide-react"
 
@@ -663,10 +664,13 @@ export default function PopularRoutes() {
             >
               {/* Photo Header with Badges & Overlay */}
               <div className="relative h-56 w-full overflow-hidden bg-warm-900 sm:h-72">
-                <img
+                <Image
                   src={activeCity.image}
                   alt={activeCity.name}
-                  className="h-full w-full object-cover"
+                  fill
+                  sizes="(max-width: 1024px) 100vw, 50vw"
+                  loading="lazy"
+                  className="object-cover"
                 />
                 <div className="absolute inset-0 bg-gradient-to-t from-warm-950/95 via-warm-950/40 to-transparent" />
 
@@ -846,10 +850,13 @@ export default function PopularRoutes() {
                 transition={{ duration: 0.3, ease: "easeOut" }}
                 className="group relative h-[580px] w-full overflow-hidden rounded-[36px] border border-warm-200 bg-warm-100 shadow-2xl"
               >
-                <img
+                <Image
                   src={activeCity.image}
                   alt={activeCity.name}
-                  className="h-full w-full object-cover transition-transform duration-700 group-hover:scale-105"
+                  fill
+                  sizes="50vw"
+                  loading="lazy"
+                  className="object-cover transition-transform duration-700 group-hover:scale-105"
                 />
                 <div className="pointer-events-none absolute inset-0 bg-gradient-to-t from-warm-950/80 via-transparent to-black/20" />
                 <div className="pointer-events-none absolute top-6 right-6 left-6 flex items-center justify-between">

@@ -1,7 +1,6 @@
 "use client"
 
 import Link from "next/link"
-// import SaragaLogo from "@/components/SaragaLogo";
 import Image from "next/image"
 import logo from "../../public/images/logo/logo-Bear-Trans-Footer.png"
 

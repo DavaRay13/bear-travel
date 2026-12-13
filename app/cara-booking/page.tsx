@@ -1,5 +1,10 @@
 import Link from "next/link"
 import { CheckCircle2, ArrowRight, MessageCircle } from "lucide-react"
+import {
+  WHATSAPP_CENTER_LOCAL,
+  WHATSAPP_CENTER_NUMBER,
+  getWhatsAppShareUrl,
+} from "@/lib/whatsapp"
 
 const bookingSteps = [
   {
@@ -82,7 +87,10 @@ export default function CaraBookingPage() {
                 <ArrowRight className="h-4 w-4" />
               </Link>
               <a
-                href="https://wa.me/6281399923755?text=Halo%20Saraga%20Wisata%2C%20saya%20ingin%20bertanya%20tentang%20cara%20booking"
+                href={getWhatsAppShareUrl(
+                  WHATSAPP_CENTER_NUMBER,
+                  "Halo Saraga Wisata, saya ingin bertanya tentang cara booking"
+                )}
                 target="_blank"
                 rel="noopener noreferrer"
                 className="inline-flex items-center gap-2 rounded-xl border border-white/25 bg-white/10 px-6 py-3 text-sm font-extrabold text-white transition-all hover:bg-white/20"
@@ -172,7 +180,7 @@ export default function CaraBookingPage() {
           <span className="text-xl">💡</span>
           <p className="text-xs leading-relaxed font-medium text-sagara-800">
             Butuh bantuan memilih jadwal atau layanan? Hubungi CS admin via
-            WhatsApp di 0813-9992-3755 untuk dibantu langsung.
+            WhatsApp di {WHATSAPP_CENTER_LOCAL} untuk dibantu langsung.
           </p>
         </div>
       </section>
@@ -231,7 +239,7 @@ export default function CaraBookingPage() {
               <ArrowRight className="h-4 w-4" />
             </Link>
             <a
-              href="https://wa.me/6281399923755"
+              href={`https://wa.me/${WHATSAPP_CENTER_NUMBER}`}
               target="_blank"
               rel="noopener noreferrer"
               className="inline-flex items-center gap-2 rounded-xl bg-white px-7 py-3.5 text-sm font-extrabold text-sagara-950 transition-all hover:bg-warm-100"

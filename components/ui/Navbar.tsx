@@ -50,13 +50,15 @@ export default function Navbar() {
             : "bg-transparent py-4 sm:py-5"
         }`}
       >
-        <nav className="px-4sm:px-6 mx-auto flex max-w-7xl items-center justify-between lg:px-8">
+        <nav className="mx-auto flex max-w-7xl items-center justify-between px-4 sm:px-6 lg:px-8">
           {/* Logo */}
           <Image
             src={logo}
             alt="Logo Bear Trans"
             width={220}
             height={60}
+            loading="eager"
+            fetchPriority="high"
             className="h-auto w-32 max-w-full sm:w-40 md:w-48"
             sizes="(max-width: 640px) 120px, (max-width: 1024px) 160px, 220px"
           />
