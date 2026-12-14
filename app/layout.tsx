@@ -13,7 +13,7 @@ const plusJakarta = Plus_Jakarta_Sans({
 })
 
 export const metadata: Metadata = {
-  title: "Saraga Wisata — Travel Antar Kota Door-to-Door",
+  title: "Bear Travel",
   description:
     "Pesan tiket travel antar kota dengan layanan door-to-door. Dijemput & diantar langsung ke alamat tujuan. Pasti berangkat, harga transparan.",
   keywords: [
