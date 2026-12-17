@@ -779,9 +779,9 @@ export default function RutePage() {
         <span className="inline-flex max-w-full items-center gap-1.5 rounded-full border border-white/15 bg-white/10 px-3 py-1.5 text-[10px] font-bold tracking-wide text-amber-400 uppercase sm:gap-2 sm:px-3.5 sm:text-xs sm:tracking-widest">
           <span>🛣️</span>
           <span className="hidden sm:inline">
-            KATALOG RUTE AKTIF SARAGA WISATA
+            KATALOG RUTE AKTIF BEAR TRAVEL
           </span>
-          <span className="sm:hidden">KATALOG RUTE SARAGA</span>
+          <span className="sm:hidden">KATALOG RUTE BEAR TRAVEL</span>
         </span>
         <h1 className="mt-3 px-2 text-xl leading-tight font-black tracking-tight text-white sm:mt-4 sm:text-5xl">
           Pilih Kota Asal Keberangkatan

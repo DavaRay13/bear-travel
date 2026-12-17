@@ -37,13 +37,13 @@ export default function TentangPage() {
         </div>
         <div className="relative z-10 mx-auto max-w-7xl px-4 text-center sm:px-6 lg:px-8">
           <span className="rounded-full bg-white/10 px-4 py-1.5 text-xs font-bold tracking-widest text-amber-400 uppercase">
-            Mengenal Saraga Wisata
+            Mengenal Bear Travel
           </span>
           <h1 className="mt-6 text-3xl font-extrabold tracking-tight sm:text-5xl">
-            Tentang Saraga Wisata
+            Tentang Bear Travel
           </h1>
           <p className="mx-auto mt-4 max-w-xl text-base leading-relaxed text-sagara-200/80 sm:text-lg">
-            SARAGA WISATA hadir sebagai mitra perjalanan dari pintu ke pintu
+            BEAR TRAVEL hadir sebagai mitra perjalanan dari pintu ke pintu
             yang tidak hanya mengantar penumpang, tetapi juga menjaga kenyamanan
             raga dan ketenangan pikiran sepanjang jalan.
           </p>

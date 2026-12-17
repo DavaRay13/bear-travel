@@ -21,7 +21,7 @@ export const metadata: Metadata = {
     "door-to-door",
     "tiket travel",
     "jemput antar alamat",
-    "Saraga Wisata",
+    "Bear Travel",
   ],
 }
 

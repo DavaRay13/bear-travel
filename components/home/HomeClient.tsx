@@ -57,7 +57,7 @@ export default function HomeClient() {
       {/* 1. Hero Section & Integrated Search Card */}
       <Hero />
 
-      {/* 2. Nilai-Nilai Utama Saraga (Prinsip Pelayanan) langsung di bawah Hero */}
+      {/* 2. Nilai-Nilai Utama Bear Travel (Prinsip Pelayanan) langsung di bawah Hero */}
       <section className="overflow-hidden bg-gradient-to-b from-warm-50 via-warm-100/50 to-warm-50 py-20 sm:py-24">
         <div className="mx-auto max-w-5xl px-4 text-center sm:px-6 lg:px-8">
           <span className="mb-2 block text-xs font-extrabold tracking-widest text-sagara-600 uppercase">

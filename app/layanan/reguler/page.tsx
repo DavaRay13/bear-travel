@@ -192,7 +192,7 @@ export default function LayananRegulerPage() {
               <div className="relative h-80 w-full overflow-hidden rounded-[28px] bg-warm-900 sm:h-[440px] md:h-[500px] lg:h-[540px]">
                 <Image
                   src="/images/services/travel-reguler.png"
-                  alt="Saraga Travel Reguler Door-to-Door Pickup"
+                  alt="Bear Travel Reguler Door-to-Door Pickup"
                   fill
                   sizes="(max-width: 1280px) 100vw, 1152px"
                   loading="eager"

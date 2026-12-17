@@ -194,7 +194,7 @@ export default function Footer() {
               <li className="flex items-start gap-2.5 pt-1 text-xs text-warm-300">
                 <span className="text-amber-400">✉️</span>
                 <a
-                  href="mailto:saragawisata@gmail.com"
+                  href="mailto:beartrans@gmail.com"
                   className="transition-colors hover:text-amber-300"
                 >
                   beartrans@gmail.com

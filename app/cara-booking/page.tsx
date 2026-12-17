@@ -64,7 +64,7 @@ export default function CaraBookingPage() {
         <div className="relative z-10 mx-auto grid max-w-7xl grid-cols-1 items-center gap-10 px-4 sm:px-6 lg:grid-cols-12 lg:px-8">
           <div className="lg:col-span-7">
             <span className="inline-flex items-center gap-2 rounded-full bg-white/10 px-4 py-1.5 text-xs font-bold tracking-widest text-amber-400 uppercase">
-              📘 Panduan Pemesanan Saraga Wisata
+              📘 Panduan Pemesanan Bear Travel
             </span>
             <h1 className="mt-6 text-3xl leading-[1.15] font-extrabold tracking-tight sm:text-5xl">
               Cara Booking &amp; Ketentuan
@@ -141,7 +141,7 @@ export default function CaraBookingPage() {
           </h2>
           <p className="mt-3 text-sm leading-relaxed font-medium text-warm-500">
             Ikuti 5 langkah sederhana berikut untuk memesan tiket perjalanan
-            Saraga Wisata.
+             Bear Travel
           </p>
         </div>
 
@@ -200,7 +200,7 @@ export default function CaraBookingPage() {
             </div>
             <p className="max-w-xs text-xs leading-relaxed font-medium text-warm-300">
               Mohon baca ketentuan berikut sebelum melakukan pemesanan tiket
-              Saraga Wisata.
+              Bear Travel.
             </p>
           </div>
 
@@ -224,7 +224,7 @@ export default function CaraBookingPage() {
       <section className="mx-auto max-w-5xl px-4 pb-20 sm:px-6 lg:px-8">
         <div className="rounded-3xl bg-gradient-to-br from-amber-400 to-amber-600 p-8 text-center text-sagara-950 shadow-2xl shadow-amber-500/20 sm:p-12">
           <h2 className="text-2xl font-black tracking-tight sm:text-3xl">
-            Siap Berangkat Bareng Saraga Wisata?
+            Siap Berangkat Bareng Bear Travel?
           </h2>
           <p className="mx-auto mt-2 max-w-lg text-sm leading-relaxed font-semibold text-sagara-900/70">
             Pilih layanan favorit Anda dan nikmati perjalanan door-to-door yang

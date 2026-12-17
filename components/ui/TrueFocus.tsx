@@ -21,7 +21,7 @@ interface FocusRect {
 }
 
 const TrueFocus: React.FC<TrueFocusProps> = ({
-  sentence = "Saraga Wisata",
+  sentence = "Bear Travel",
   separator = " ",
   manualMode = false,
   blurAmount = 5,
