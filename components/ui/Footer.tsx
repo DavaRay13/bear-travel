@@ -3,6 +3,12 @@
 import Link from "next/link"
 import Image from "next/image"
 import logo from "../../public/images/logo/logo-Bear-Trans-Footer.png"
+import {
+  BUSINESS_ADDRESS_SUKABUMI_FULL,
+  BUSINESS_EMAIL,
+  BUSINESS_MAPS_URL,
+  BUSINESS_PHONE_SUKABUMI_DISPLAY,
+} from "@/lib/site"
 
 export default function Footer() {
   const currentYear = new Date().getFullYear()
@@ -325,10 +331,10 @@ export default function Footer() {
               <li className="flex items-start gap-2.5 pt-1 text-xs text-warm-300">
                 <span className="text-amber-400">✉️</span>
                 <a
-                  href="mailto:beartranstourtravel@gmail.com"
+                  href={`mailto:${BUSINESS_EMAIL}`}
                   className="transition-colors hover:text-amber-300"
                 >
-                  beartranstourtravel@gmail.com
+                  {BUSINESS_EMAIL}
                 </a>
               </li>
               <li className="flex items-start gap-2.5 text-xs text-warm-300">
@@ -344,9 +350,20 @@ export default function Footer() {
                 <span className="text-amber-400">📍</span>
                 <span className="text-justify">
                   Kantor Cabang Bear Trans: <br />
-                  Jl. Sejahtera, warudoyong, Dayeuhluhur, Kota Sukabumi. <br />{" "}
-                  TLP/WA : 085770370368{" "}
+                  {BUSINESS_ADDRESS_SUKABUMI_FULL} <br /> TLP/WA :{" "}
+                  {BUSINESS_PHONE_SUKABUMI_DISPLAY}
                 </span>
+              </li>
+              <li className="pt-1">
+                <a
+                  href={BUSINESS_MAPS_URL}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="inline-flex items-center gap-2 rounded-xl border border-amber-400/35 bg-white/10 px-3.5 py-2 text-xs font-bold text-amber-300 transition-all hover:border-amber-400 hover:bg-amber-400 hover:text-sagara-950"
+                >
+                  <span>🗺️</span>
+                  <span>Lihat Lokasi di Google Maps</span>
+                </a>
               </li>
             </ul>
           </div>

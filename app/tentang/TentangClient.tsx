@@ -1,7 +1,17 @@
 "use client"
 
+import { ExternalLink, Mail, MapPin, Phone } from "lucide-react"
 import FlowingMenu from "@/components/FlowingMenu"
 import AboutUsSection from "@/components/ui/about-us-section"
+import {
+  BUSINESS_ADDRESS_SUKABUMI_FULL,
+  BUSINESS_EMAIL,
+  BUSINESS_MAPS_EMBED_URL,
+  BUSINESS_MAPS_URL,
+  BUSINESS_PHONE_SUKABUMI_DISPLAY,
+  BUSINESS_PHONE_SUKABUMI_E164,
+  SITE_NAME,
+} from "@/lib/site"
 
 const valueItems = [
   {
@@ -78,6 +88,99 @@ export default function TentangPage() {
               marqueeTextColor="#120F17"
               borderColor="#ffffff"
             />
+          </div>
+        </div>
+
+        {/* Lokasi & Alamat Resmi (Local SEO) */}
+        <div className="border-t border-warm-200 pt-16 pb-4">
+          <div className="mb-10 text-center">
+            <span className="block text-xs font-bold tracking-widest text-sagara-600 uppercase">
+              Kunjungi Kantor Kami
+            </span>
+            <h2 className="mt-2 text-2xl font-extrabold tracking-tight text-warm-900 sm:text-3xl">
+              Lokasi {SITE_NAME}
+            </h2>
+            <p className="mx-auto mt-2 max-w-lg text-sm text-warm-500">
+              Temukan titik lokasi resmi kami di Google Maps untuk informasi
+              rute, pemesanan langsung, atau pengiriman paket kilat.
+            </p>
+          </div>
+
+          <div className="grid grid-cols-1 gap-6 overflow-hidden rounded-3xl border border-warm-200 bg-white p-5 shadow-lg sm:p-8 lg:grid-cols-12 lg:items-center">
+            <div className="space-y-4 lg:col-span-5">
+              <div className="flex items-start gap-3">
+                <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-sagara-50 text-sagara-700">
+                  <MapPin className="h-5 w-5" />
+                </span>
+                <div>
+                  <h3 className="text-sm font-extrabold text-warm-900">
+                    {SITE_NAME}
+                  </h3>
+                  <p className="mt-1 text-xs leading-relaxed text-warm-600 sm:text-sm">
+                    {BUSINESS_ADDRESS_SUKABUMI_FULL}
+                  </p>
+                </div>
+              </div>
+
+              <div className="flex items-center gap-3">
+                <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-sagara-50 text-sagara-700">
+                  <Phone className="h-5 w-5" />
+                </span>
+                <div>
+                  <p className="text-[11px] font-bold tracking-wider text-warm-400 uppercase">
+                    Telepon / WhatsApp
+                  </p>
+                  <a
+                    href={`https://wa.me/${BUSINESS_PHONE_SUKABUMI_E164.replace("+", "")}`}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="text-sm font-bold text-warm-900 transition-colors hover:text-sagara-700"
+                  >
+                    {BUSINESS_PHONE_SUKABUMI_DISPLAY}
+                  </a>
+                </div>
+              </div>
+
+              <div className="flex items-center gap-3">
+                <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-sagara-50 text-sagara-700">
+                  <Mail className="h-5 w-5" />
+                </span>
+                <div>
+                  <p className="text-[11px] font-bold tracking-wider text-warm-400 uppercase">
+                    Email
+                  </p>
+                  <a
+                    href={`mailto:${BUSINESS_EMAIL}`}
+                    className="text-sm font-bold break-all text-warm-900 transition-colors hover:text-sagara-700"
+                  >
+                    {BUSINESS_EMAIL}
+                  </a>
+                </div>
+              </div>
+
+              <div className="pt-2">
+                <a
+                  href={BUSINESS_MAPS_URL}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="inline-flex w-full items-center justify-center gap-2 rounded-xl bg-sagara-800 px-5 py-3 text-sm font-extrabold text-white shadow-md transition-all hover:bg-sagara-900 active:scale-[0.98] sm:w-auto"
+                >
+                  <span>Lihat Lokasi di Google Maps</span>
+                  <ExternalLink className="h-4 w-4" />
+                </a>
+              </div>
+            </div>
+
+            <div className="overflow-hidden rounded-2xl border border-warm-200 bg-warm-100 lg:col-span-7">
+              <iframe
+                title={`Peta Lokasi ${SITE_NAME}`}
+                src={BUSINESS_MAPS_EMBED_URL}
+                className="h-64 w-full border-0 sm:h-72 lg:h-80"
+                loading="lazy"
+                referrerPolicy="no-referrer-when-downgrade"
+                allowFullScreen
+              />
+            </div>
           </div>
         </div>
       </section>

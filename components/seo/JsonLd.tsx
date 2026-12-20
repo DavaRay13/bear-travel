@@ -1,4 +1,11 @@
-import { SITE_NAME, SITE_URL } from "@/lib/site"
+import {
+  BUSINESS_ADDRESS_SUKABUMI,
+  BUSINESS_EMAIL,
+  BUSINESS_MAPS_URL,
+  BUSINESS_PHONE_SUKABUMI_E164,
+  SITE_NAME,
+  SITE_URL,
+} from "@/lib/site"
 
 const serviceAreas = [
   "Jakarta",
@@ -41,7 +48,8 @@ export default function JsonLd() {
         description:
           "Bear Trans Tour & Travel menyediakan layanan perjalanan travel door-to-door antar kota, carter drop privat 1-arah, sewa mobil plus driver harian, dan kirim paket kilat same-day.",
         telephone: "+6285781265806",
-        email: "beartrans@gmail.com",
+        email: BUSINESS_EMAIL,
+        hasMap: BUSINESS_MAPS_URL,
         // TODO: Konfirmasi kisaran harga resmi bisnis
         priceRange: "[ISI_KISARAN_HARGA_CONTOH_Rp100000-Rp350000]",
         address: {
@@ -91,16 +99,13 @@ export default function JsonLd() {
         department: [
           {
             "@type": "TravelAgency",
-            name: "Bear Trans Tour & Travel — Kantor Cabang Sukabumi",
-            telephone: "+6285770370368",
+            name: `${SITE_NAME} — Kantor Cabang Sukabumi`,
+            telephone: BUSINESS_PHONE_SUKABUMI_E164,
+            email: BUSINESS_EMAIL,
+            hasMap: BUSINESS_MAPS_URL,
             address: {
               "@type": "PostalAddress",
-              streetAddress: "Jl. Sejahtera, Warudoyong, Dayeuhluhur",
-              addressLocality: "Kota Sukabumi",
-              addressRegion: "Jawa Barat",
-              // TODO: Isi kode pos Kantor Cabang Sukabumi
-              postalCode: "[ISI_KODE_POS_SUKABUMI]",
-              addressCountry: "ID",
+              ...BUSINESS_ADDRESS_SUKABUMI,
             },
           },
         ],
