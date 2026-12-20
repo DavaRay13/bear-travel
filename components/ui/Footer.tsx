@@ -84,9 +84,20 @@ export default function Footer() {
                 aria-label="Instagram Bear Trans"
                 className="inline-flex items-center gap-2 rounded-xl border border-white/15 bg-white/10 px-3.5 py-2 text-xs font-bold text-warm-200 transition-all hover:border-amber-400/50 hover:bg-white/15 hover:text-amber-300"
               >
-                  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="20" height="20" fill="none">
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  viewBox="0 0 24 24"
+                  width="20"
+                  height="20"
+                  fill="none"
+                >
                   <defs>
-                    <radialGradient id="igOutlineGrad" cx="30%" cy="107%" r="150%">
+                    <radialGradient
+                      id="igOutlineGrad"
+                      cx="30%"
+                      cy="107%"
+                      r="150%"
+                    >
                       <stop offset="0%" stop-color="#fdf497" />
                       <stop offset="5%" stop-color="#fdf497" />
                       <stop offset="45%" stop-color="#fd5949" />
@@ -94,9 +105,31 @@ export default function Footer() {
                       <stop offset="90%" stop-color="#285AEB" />
                     </radialGradient>
                   </defs>
-                  <rect x="2" y="2" width="20" height="20" rx="5" ry="5" stroke="url(#igOutlineGrad)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
-                  <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z" stroke="url(#igOutlineGrad)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
-                  <circle cx="17.5" cy="6.5" r="1.2" fill="url(#igOutlineGrad)" />
+                  <rect
+                    x="2"
+                    y="2"
+                    width="20"
+                    height="20"
+                    rx="5"
+                    ry="5"
+                    stroke="url(#igOutlineGrad)"
+                    stroke-width="2"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  />
+                  <path
+                    d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"
+                    stroke="url(#igOutlineGrad)"
+                    stroke-width="2"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  />
+                  <circle
+                    cx="17.5"
+                    cy="6.5"
+                    r="1.2"
+                    fill="url(#igOutlineGrad)"
+                  />
                 </svg>
                 <span>@beartrans.official</span>
               </a>
@@ -109,18 +142,53 @@ export default function Footer() {
                 aria-label="TikTok Bear Trans"
                 className="inline-flex items-center gap-2 rounded-xl border border-white/15 bg-white/10 px-3.5 py-2 text-xs font-bold text-warm-200 transition-all hover:border-amber-400/50 hover:bg-white/15 hover:text-amber-300"
               >
-               <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="20" height="20" fill="none">
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  viewBox="0 0 24 24"
+                  width="20"
+                  height="20"
+                  fill="none"
+                >
                   <defs>
-                    <linearGradient id="ttFrameGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                    <linearGradient
+                      id="ttFrameGrad"
+                      x1="0%"
+                      y1="0%"
+                      x2="100%"
+                      y2="100%"
+                    >
                       <stop offset="0%" stop-color="#25F4EE" />
                       <stop offset="100%" stop-color="#FE2C55" />
                     </linearGradient>
                   </defs>
-                  <rect x="2" y="2" width="20" height="20" rx="5" ry="5" stroke="url(#ttFrameGrad)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
-                  
-                  <path d="M13.5 6.3V14.3C13.5 15.96 12.16 17.3 10.5 17.3C8.84 17.3 7.5 15.96 7.5 14.3C7.5 12.64 8.84 11.3 10.5 11.3M13.5 6.3C13.8 8.3 15.3 9.8 17.3 10" stroke="#25F4EE" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
-                  
-                  <path d="M14.3 6.8V14.8C14.3 16.46 12.96 17.8 11.3 17.8C9.64 17.8 8.3 16.46 8.3 14.8C8.3 13.14 9.64 11.8 11.3 11.8M14.3 6.8C14.6 8.8 16.1 10.3 18.1 10.5" stroke="#FE2C55" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
+                  <rect
+                    x="2"
+                    y="2"
+                    width="20"
+                    height="20"
+                    rx="5"
+                    ry="5"
+                    stroke="url(#ttFrameGrad)"
+                    stroke-width="2"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  />
+
+                  <path
+                    d="M13.5 6.3V14.3C13.5 15.96 12.16 17.3 10.5 17.3C8.84 17.3 7.5 15.96 7.5 14.3C7.5 12.64 8.84 11.3 10.5 11.3M13.5 6.3C13.8 8.3 15.3 9.8 17.3 10"
+                    stroke="#25F4EE"
+                    stroke-width="1.8"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  />
+
+                  <path
+                    d="M14.3 6.8V14.8C14.3 16.46 12.96 17.8 11.3 17.8C9.64 17.8 8.3 16.46 8.3 14.8C8.3 13.14 9.64 11.8 11.3 11.8M14.3 6.8C14.6 8.8 16.1 10.3 18.1 10.5"
+                    stroke="#FE2C55"
+                    stroke-width="1.8"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  />
                 </svg>
                 <span>@bear_trans_</span>
               </a>
@@ -133,16 +201,45 @@ export default function Footer() {
                 aria-label="Facebook Bear Trans"
                 className="inline-flex items-center gap-2 rounded-xl border border-white/15 bg-white/10 px-3.5 py-2 text-xs font-bold text-warm-200 transition-all hover:border-amber-400/50 hover:bg-white/15 hover:text-amber-300"
               >
-               <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="20" height="20" fill="none">
-                <defs>
-                  <linearGradient id="fbOutlineClean" x1="0%" y1="0%" x2="100%" y2="100%">
-                    <stop offset="0%" stop-color="#18ACFE" />
-                    <stop offset="100%" stop-color="#0163E0" />
-                  </linearGradient>
-                </defs>
-                <rect x="2" y="2" width="20" height="20" rx="5" ry="5" stroke="url(#fbOutlineClean)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
-                <path d="M16 8H14C12.9 8 12 8.9 12 10V22M9.5 13.5H15.5" stroke="url(#fbOutlineClean)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
-              </svg>
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  viewBox="0 0 24 24"
+                  width="20"
+                  height="20"
+                  fill="none"
+                >
+                  <defs>
+                    <linearGradient
+                      id="fbOutlineClean"
+                      x1="0%"
+                      y1="0%"
+                      x2="100%"
+                      y2="100%"
+                    >
+                      <stop offset="0%" stop-color="#18ACFE" />
+                      <stop offset="100%" stop-color="#0163E0" />
+                    </linearGradient>
+                  </defs>
+                  <rect
+                    x="2"
+                    y="2"
+                    width="20"
+                    height="20"
+                    rx="5"
+                    ry="5"
+                    stroke="url(#fbOutlineClean)"
+                    stroke-width="2"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  />
+                  <path
+                    d="M16 8H14C12.9 8 12 8.9 12 10V22M9.5 13.5H15.5"
+                    stroke="url(#fbOutlineClean)"
+                    stroke-width="2"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  />
+                </svg>
                 <span>bear_trans_</span>
               </a>
             </div>
@@ -154,21 +251,55 @@ export default function Footer() {
                 aria-label="Threads Bear Trans"
                 className="inline-flex items-center gap-2 rounded-xl border border-white/15 bg-white/10 px-3.5 py-2 text-xs font-bold text-warm-200 transition-all hover:border-amber-400/50 hover:bg-white/15 hover:text-amber-300"
               >
-               <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="20" height="20" fill="none">
-                <defs>
-                  <linearGradient id="threadsWhiteGrad" x1="0%" y1="0%" x2="100%" y2="100%">
-                    <stop offset="0%" stop-color="#FFFFFF" />
-                    <stop offset="60%" stop-color="#F4F4F5" />
-                    <stop offset="100%" stop-color="#D4D4D8" />
-                  </linearGradient>
-                </defs>
-                
-                <rect x="2" y="2" width="20" height="20" rx="5" ry="5" stroke="url(#threadsWhiteGrad)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
-                
-                
-                <path d="M16.8 11.4C16.7 8.4 14.7 6.5 12 6.5C8.8 6.5 6.8 8.8 6.8 12C6.8 15.2 8.9 17.5 12.2 17.5C14.3 17.5 15.8 16.6 16.6 15.2" stroke="url(#threadsWhiteGrad)" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
-                <path d="M14.2 11.8C14.2 13.3 13.2 14.3 11.8 14.3C10.5 14.3 9.6 13.4 9.6 12.1C9.6 10.8 10.5 9.9 11.8 9.9C13.2 9.9 14.2 10.8 14.2 12.2V13.4C14.2 14.3 14.7 14.9 15.5 14.9C16.3 14.9 16.9 14.1 16.9 12.7C16.9 12.2 16.85 11.8 16.8 11.4" stroke="url(#threadsWhiteGrad)" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
-              </svg>
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  viewBox="0 0 24 24"
+                  width="20"
+                  height="20"
+                  fill="none"
+                >
+                  <defs>
+                    <linearGradient
+                      id="threadsWhiteGrad"
+                      x1="0%"
+                      y1="0%"
+                      x2="100%"
+                      y2="100%"
+                    >
+                      <stop offset="0%" stop-color="#FFFFFF" />
+                      <stop offset="60%" stop-color="#F4F4F5" />
+                      <stop offset="100%" stop-color="#D4D4D8" />
+                    </linearGradient>
+                  </defs>
+
+                  <rect
+                    x="2"
+                    y="2"
+                    width="20"
+                    height="20"
+                    rx="5"
+                    ry="5"
+                    stroke="url(#threadsWhiteGrad)"
+                    stroke-width="2"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  />
+
+                  <path
+                    d="M16.8 11.4C16.7 8.4 14.7 6.5 12 6.5C8.8 6.5 6.8 8.8 6.8 12C6.8 15.2 8.9 17.5 12.2 17.5C14.3 17.5 15.8 16.6 16.6 15.2"
+                    stroke="url(#threadsWhiteGrad)"
+                    stroke-width="1.85"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  />
+                  <path
+                    d="M14.2 11.8C14.2 13.3 13.2 14.3 11.8 14.3C10.5 14.3 9.6 13.4 9.6 12.1C9.6 10.8 10.5 9.9 11.8 9.9C13.2 9.9 14.2 10.8 14.2 12.2V13.4C14.2 14.3 14.7 14.9 15.5 14.9C16.3 14.9 16.9 14.1 16.9 12.7C16.9 12.2 16.85 11.8 16.8 11.4"
+                    stroke="url(#threadsWhiteGrad)"
+                    stroke-width="1.85"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  />
+                </svg>
                 <span>@bear_trans_</span>
               </a>
             </div>
@@ -194,10 +325,10 @@ export default function Footer() {
               <li className="flex items-start gap-2.5 pt-1 text-xs text-warm-300">
                 <span className="text-amber-400">✉️</span>
                 <a
-                  href="mailto:beartrans@gmail.com"
+                  href="mailto:beartranstourtravel@gmail.com"
                   className="transition-colors hover:text-amber-300"
                 >
-                  beartrans@gmail.com
+                  beartranstourtravel@gmail.com
                 </a>
               </li>
               <li className="flex items-start gap-2.5 text-xs text-warm-300">
