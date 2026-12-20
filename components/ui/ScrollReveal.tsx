@@ -34,7 +34,7 @@ const ScrollReveal: React.FC<ScrollRevealProps> = ({
   wordAnimationEnd = "bottom bottom",
   scrubValue = 1.2,
 }) => {
-  const containerRef = useRef<HTMLHeadingElement>(null)
+  const containerRef = useRef<HTMLDivElement>(null)
 
   const splitText = useMemo(() => {
     const text = typeof children === "string" ? children : ""
@@ -129,9 +129,9 @@ const ScrollReveal: React.FC<ScrollRevealProps> = ({
   ])
 
   return (
-    <h2 ref={containerRef} className={`scroll-reveal ${containerClassName}`}>
+    <div ref={containerRef} className={`scroll-reveal ${containerClassName}`}>
       <p className={`scroll-reveal-text ${textClassName}`}>{splitText}</p>
-    </h2>
+    </div>
   )
 }
 

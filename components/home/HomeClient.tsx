@@ -3,30 +3,18 @@
 import dynamic from "next/dynamic"
 import Hero from "@/components/home/Hero"
 
-// Lazy-load all below-fold sections to improve mobile LCP
+// Lazy-load below-fold sections while keeping SSR enabled for SEO crawlability
 const ValueProposition = dynamic(
-  () => import("@/components/home/ValueProposition"),
-  { ssr: false }
+  () => import("@/components/home/ValueProposition")
 )
-const HowItWorks = dynamic(() => import("@/components/home/HowItWorks"), {
-  ssr: false,
-})
-const PopularRoutes = dynamic(() => import("@/components/home/PopularRoutes"), {
-  ssr: false,
-})
+const HowItWorks = dynamic(() => import("@/components/home/HowItWorks"))
+const PopularRoutes = dynamic(() => import("@/components/home/PopularRoutes"))
 const AboutUsSection = dynamic(
-  () => import("@/components/ui/about-us-section"),
-  { ssr: false }
+  () => import("@/components/ui/about-us-section")
 )
-const CTASection = dynamic(() => import("@/components/home/CTASection"), {
-  ssr: false,
-})
-const FlowingMenu = dynamic(() => import("@/components/FlowingMenu"), {
-  ssr: false,
-})
-const ScrollReveal = dynamic(() => import("@/components/ui/ScrollReveal"), {
-  ssr: false,
-})
+const CTASection = dynamic(() => import("@/components/home/CTASection"))
+const FlowingMenu = dynamic(() => import("@/components/FlowingMenu"))
+const ScrollReveal = dynamic(() => import("@/components/ui/ScrollReveal"))
 
 const menuItems = [
   {
@@ -86,7 +74,7 @@ export default function HomeClient() {
         </div>
       </section>
 
-      {/* 3. Section Tentang Bear Travel Wisata */}
+      {/* 3. Section Tentang Bear Trans */}
       <div id="tentang" className="scroll-mt-20">
         <AboutUsSection />
       </div>

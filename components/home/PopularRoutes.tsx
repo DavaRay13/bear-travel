@@ -666,7 +666,7 @@ export default function PopularRoutes() {
               <div className="relative h-56 w-full overflow-hidden bg-warm-900 sm:h-72">
                 <Image
                   src={activeCity.image}
-                  alt={activeCity.name}
+                  alt={`Rute travel door-to-door Bear Trans ${activeCity.name}`}
                   fill
                   sizes="(max-width: 1024px) 100vw, 50vw"
                   loading="lazy"
@@ -852,7 +852,7 @@ export default function PopularRoutes() {
               >
                 <Image
                   src={activeCity.image}
-                  alt={activeCity.name}
+                  alt={`Rute travel door-to-door Bear Trans ${activeCity.name}`}
                   fill
                   sizes="50vw"
                   loading="lazy"

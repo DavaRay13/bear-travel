@@ -19,7 +19,7 @@ export default function Footer() {
         <div className="mb-12 grid grid-cols-1 gap-10 md:grid-cols-2 lg:grid-cols-12">
           {/* Brand & Overview (4 Cols) */}
           <div className="space-y-4 lg:col-span-4">
-            <Image src={logo} alt="Logo Bear Trans" width={190} />
+            <Image src={logo} alt="Logo Bear Trans Tour & Travel" width={190} />
 
             <p className="max-w-sm text-xs leading-relaxed text-warm-300 sm:text-sm">
               Layanan profesional shuttle travel harian, carter privat drop
@@ -39,9 +39,9 @@ export default function Footer() {
 
           {/* Layanan Utama (3 Cols) */}
           <div className="lg:col-span-3">
-            <h4 className="mb-4 text-xs font-black tracking-widest text-amber-400 uppercase">
+            <p className="mb-4 text-xs font-black tracking-widest text-amber-400 uppercase">
               Layanan Utama
-            </h4>
+            </p>
             <ul className="space-y-2.5">
               {[
                 { label: "🚐 Travel Reguler Harian", href: "/layanan/reguler" },
@@ -73,9 +73,9 @@ export default function Footer() {
 
           {/* Media Sosial Instagram */}
           <div className="space-y-4 lg:col-span-2">
-            <h4 className="mb-4 text-xs font-black tracking-widest text-amber-400 uppercase">
+            <p className="mb-4 text-xs font-black tracking-widest text-amber-400 uppercase">
               Social Media
-            </h4>
+            </p>
             <div className="pt-1">
               <a
                 href="https://www.instagram.com/bear_trans_/"
@@ -307,9 +307,9 @@ export default function Footer() {
 
           {/* Kontak Admin CS (3 Cols) */}
           <div className="lg:col-span-3">
-            <h4 className="mb-4 text-xs font-black tracking-widest text-amber-400 uppercase">
+            <p className="mb-4 text-xs font-black tracking-widest text-amber-400 uppercase">
               Pemesanan &amp; CS Admin
-            </h4>
+            </p>
             <ul className="space-y-3">
               <li>
                 <a

@@ -1,3 +1,4 @@
+import type { Metadata } from "next"
 import Link from "next/link"
 import { CheckCircle2, ArrowRight, MessageCircle } from "lucide-react"
 import {
@@ -5,6 +6,19 @@ import {
   WHATSAPP_CENTER_NUMBER,
   getWhatsAppShareUrl,
 } from "@/lib/whatsapp"
+import { buildMetadata } from "@/lib/site"
+
+export const metadata: Metadata = buildMetadata({
+  title: "Cara Booking & Ketentuan Pemesanan",
+  description:
+    "Panduan lengkap cara memesan tiket travel door-to-door, carter drop, sewa mobil plus driver, dan titip paket kilat di Bear Trans Tour & Travel beserta syarat dan ketentuannya.",
+  path: "/cara-booking",
+  keywords: [
+    "cara booking travel Bear Trans",
+    "panduan pesan tiket travel WA",
+    "syarat ketentuan Bear Trans",
+  ],
+})
 
 const bookingSteps = [
   {

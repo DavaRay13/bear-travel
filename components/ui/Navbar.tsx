@@ -54,7 +54,7 @@ export default function Navbar() {
           {/* Logo */}
           <Image
             src={logo}
-            alt="Logo Bear Trans"
+            alt="Logo Bear Trans Tour & Travel"
             width={220}
             height={60}
             loading="eager"

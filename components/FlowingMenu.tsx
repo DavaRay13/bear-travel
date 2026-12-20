@@ -54,7 +54,7 @@ export default function FlowingMenu({
               {/* Background Image */}
               <Image
                 src={item.image}
-                alt={item.text}
+                alt={`Destinasi travel antar kota ${item.text} bersama Bear Trans`}
                 fill
                 sizes="(max-width: 768px) 100vw, 400px"
                 loading="lazy"

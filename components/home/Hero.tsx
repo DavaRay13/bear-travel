@@ -83,7 +83,7 @@ export default function Hero() {
             >
               <Image
                 src={slide.image}
-                alt={slide.title}
+                alt={`Layanan travel door-to-door Bear Trans rute kota ${slide.title}`}
                 fill
                 sizes="100vw"
                 className="object-cover"
@@ -118,6 +118,7 @@ export default function Hero() {
       <div className="relative z-20 mx-auto mt-auto w-full max-w-6xl px-4 py-4 pb-8 sm:px-6 sm:pb-12 lg:px-8">
         <div className="rounded-3xl border border-white/60 bg-white/90 p-4 shadow-2xl backdrop-blur-xl sm:p-5">
           <div className="mb-3 flex items-center justify-between px-2">
+            <h2 className="sr-only">Layanan Utama Bear Trans</h2>
             <span className="flex items-center gap-1.5 text-[11px] font-black tracking-widest text-sagara-800 uppercase">
               <span>✨</span> Layanan Utama BEAR TRANS
             </span>

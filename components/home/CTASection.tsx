@@ -38,9 +38,9 @@ export default function CTASection() {
             />
           </div>
 
-          <h3 className="text-2xl leading-snug font-black tracking-tight text-warm-900 sm:text-3xl">
+          <h2 className="text-2xl leading-snug font-black tracking-tight text-warm-900 sm:text-3xl">
             Siap untuk Perjalanan Tanpa Ribet?
-          </h3>
+          </h2>
 
           <p className="mx-auto max-w-xl text-sm leading-relaxed font-medium text-warm-800 sm:text-base">
             Ribuan penumpang sudah mempercayakan perjalanan mereka bersama kami.
