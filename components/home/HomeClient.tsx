@@ -86,7 +86,7 @@ export default function HomeClient() {
         </div>
       </section>
 
-      {/* 3. Section Tentang Saraga Wisata */}
+      {/* 3. Section Tentang Bear Travel Wisata */}
       <div id="tentang" className="scroll-mt-20">
         <AboutUsSection />
       </div>
