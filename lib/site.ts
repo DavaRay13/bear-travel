@@ -6,8 +6,11 @@ export const DEFAULT_OG_IMAGE = "/images/services/travel-reguler.png"
 
 export const BUSINESS_EMAIL = "beartranstourtravel@gmail.com"
 export const BUSINESS_MAPS_URL = "https://share.google/G9K4nrqX7JfXjxNFJ"
-export const BUSINESS_MAPS_EMBED_URL =
-  "https://maps.google.com/maps?q=Blok+C+No.35,+Pusaka+Bumi,+Kec.+Parungkuda,+Kabupaten+Sukabumi,+Jawa+Barat+43357&t=&z=15&ie=UTF8&iwloc=&output=embed"
+// Koordinat default wilayah Kec. Parungkuda, Kab. Sukabumi (ubah jika ada titik GPS presisi Blok C No.35)
+export const BUSINESS_COORDS = {
+  lat: -6.8502,
+  lng: 106.7642,
+} as const
 export const BUSINESS_PHONE_SUKABUMI_DISPLAY = "0857-7037-0368"
 export const BUSINESS_PHONE_SUKABUMI_E164 = "+6285770370368"
 export const BUSINESS_ADDRESS_SUKABUMI = {

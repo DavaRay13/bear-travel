@@ -1,5 +1,6 @@
 import {
   BUSINESS_ADDRESS_SUKABUMI,
+  BUSINESS_COORDS,
   BUSINESS_EMAIL,
   BUSINESS_MAPS_URL,
   BUSINESS_PHONE_SUKABUMI_E164,
@@ -106,6 +107,11 @@ export default function JsonLd() {
             address: {
               "@type": "PostalAddress",
               ...BUSINESS_ADDRESS_SUKABUMI,
+            },
+            geo: {
+              "@type": "GeoCoordinates",
+              latitude: BUSINESS_COORDS.lat,
+              longitude: BUSINESS_COORDS.lng,
             },
           },
         ],

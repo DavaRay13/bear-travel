@@ -2,16 +2,30 @@
 
 import Link from "next/link"
 import Image from "next/image"
+import dynamic from "next/dynamic"
+import { usePathname } from "next/navigation"
 import logo from "../../public/images/logo/logo-Bear-Trans-Footer.png"
 import {
   BUSINESS_ADDRESS_SUKABUMI_FULL,
   BUSINESS_EMAIL,
   BUSINESS_MAPS_URL,
   BUSINESS_PHONE_SUKABUMI_DISPLAY,
+  SITE_NAME,
 } from "@/lib/site"
+
+const LocationMap = dynamic(() => import("@/components/ui/LocationMap"), {
+  ssr: false,
+  loading: () => (
+    <div className="flex h-64 w-full items-center justify-center rounded-2xl border border-white/15 bg-warm-900/90 text-xs font-medium text-warm-300 sm:h-72">
+      Memuat peta lokasi...
+    </div>
+  ),
+})
 
 export default function Footer() {
   const currentYear = new Date().getFullYear()
+  const pathname = usePathname()
+  const isHomePage = pathname === "/"
 
   return (
     <footer className="relative overflow-hidden border-t border-warm-800 bg-warm-950 text-white">
@@ -368,6 +382,42 @@ export default function Footer() {
             </ul>
           </div>
         </div>
+
+        {/* Interactive Leaflet Map (Homepage Footer only) */}
+        {isHomePage && (
+          <div className="mb-10 rounded-3xl border border-white/10 bg-white/5 p-4 backdrop-blur-sm sm:p-6">
+            <div className="grid grid-cols-1 items-center gap-6 lg:grid-cols-12">
+              <div className="space-y-3 lg:col-span-5">
+                <span className="inline-flex items-center gap-1.5 rounded-full border border-amber-400/30 bg-amber-400/10 px-3 py-1 text-[10px] font-black tracking-widest text-amber-300 uppercase">
+                  📍 LOKASI KAMI
+                </span>
+                <p className="text-lg font-extrabold tracking-tight text-white sm:text-xl">
+                  Lokasi {SITE_NAME}
+                </p>
+                <p className="text-xs leading-relaxed text-warm-300 sm:text-sm">
+                  {BUSINESS_ADDRESS_SUKABUMI_FULL}
+                </p>
+                <p className="text-xs font-semibold text-warm-200">
+                  TLP/WA: {BUSINESS_PHONE_SUKABUMI_DISPLAY}
+                </p>
+                <div className="pt-1">
+                  <a
+                    href={BUSINESS_MAPS_URL}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="inline-flex items-center gap-2 rounded-xl bg-amber-400 px-4 py-2.5 text-xs font-extrabold text-sagara-950 shadow-md transition-all hover:bg-amber-300 active:scale-[0.98]"
+                  >
+                    <span>🗺️</span>
+                    <span>Lihat Lokasi di Google Maps</span>
+                  </a>
+                </div>
+              </div>
+              <div className="lg:col-span-7">
+                <LocationMap heightClassName="h-64 sm:h-72" zoom={15} />
+              </div>
+            </div>
+          </div>
+        )}
 
         {/* Bottom Copyright Divider */}
         <div className="flex flex-col items-center justify-between gap-4 border-t border-warm-800/80 pt-6 sm:flex-row">

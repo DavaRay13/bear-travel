@@ -22,7 +22,7 @@ const defaultItems: InteractiveMenuItem[] = [
   { label: "Rute", icon: Compass, href: "/rute" },
   { label: "Pesan", icon: Calendar, href: "/#cari" },
   { label: "Layanan", icon: Briefcase, href: "/layanan" },
-  { label: "Tentang", icon: Shield, href: "/tentang" },
+  { label: "Tentang", icon: Shield, href: "/#tentang" },
 ]
 
 const InteractiveMenu: React.FC<InteractiveMenuProps> = ({ items }) => {
